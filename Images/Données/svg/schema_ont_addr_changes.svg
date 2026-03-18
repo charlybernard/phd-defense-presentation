@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="449.79172mm"
+   height="158.74998mm"
+   viewBox="0 0 449.79172 158.74997"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:version="1.2 (dc2aeda, 2022-05-15)"
+   sodipodi:docname="schema_ont_addr_changes.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.2510313"
+     inkscape:cx="966.01499"
+     inkscape:cy="587.57613"
+     inkscape:window-width="1463"
+     inkscape:window-height="917"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g389"
+     showguides="true"
+     showgrid="false" /><defs
+     id="defs1"><marker
+       style="overflow:visible"
+       id="ColoredTriangle-9"
+       refX="-1.5"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Colored triangle"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"><path
+         transform="scale(0.5)"
+         style="fill:context-fill;fill-rule:evenodd;stroke:context-stroke;stroke-width:2"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path187" /></marker><marker
+       style="overflow:visible"
+       id="TriangleStart_Fnone_S-000000-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="TriangleStart"
+       markerWidth="5.3244081"
+       markerHeight="6.155385"
+       viewBox="0 0 5.3244081 6.1553851"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"><path
+         transform="scale(0.5)"
+         style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path4-3" /></marker><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect381-8" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect384-0" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect385-5" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect388-6" /><marker
+       id="marker416-6"
+       viewBox="-10 -10 20 20"
+       markerWidth="8"
+       markerHeight="8"
+       markerUnits="userSpaceOnUse"
+       orient="auto"
+       refX="-8"
+       refY="0"
+       preserveAspectRatio="xMidYMid"><path
+         d="M 0,-8 8,0 0,8 -8,0 0,-8 8,0"
+         class="white"
+         style="fill:#ffffff;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path416-4" /></marker><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect690-0" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect17-0" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect50-4" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="109.1117"
+       height="32.238152"
+       id="rect52-6" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect54-2" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect138-5" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect28-9" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect30-87" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect32-2" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect34-8" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect36-2" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect38-9" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect177" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect179" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect181" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect400" /><rect
+       x="1011.0719"
+       y="291.90472"
+       width="201.57701"
+       height="69.90831"
+       id="rect401" /></defs><g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(877.41791,-82.651668)"><path
+       class="link-path node0 node17 normal"
+       d="m -651.21715,173.44337 c 31.69784,0.0205 43.4491,9.32695 43.99769,22.04724 0.5351,12.40753 -6.34497,26.17588 -29.63714,26.85847"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path398"
+       sodipodi:nodetypes="csc" /><path
+       class="link-path node21 node2 dashed"
+       d="m -526.10693,204.32211 -13.23486,-33.62283"
+       style="fill:none;stroke:#000000;stroke-width:1.167;stroke-dasharray:2.334, 2.334;stroke-dashoffset:0;marker-start:url(#marker416-6)"
+       id="path397"
+       sodipodi:nodetypes="cc" /><path
+       class="link-path node21 node2 dashed"
+       d="m -526.10693,119.89646 -13.23486,33.62283"
+       style="fill:none;stroke:#000000;stroke-width:1.167;stroke-dasharray:2.334, 2.334;stroke-dashoffset:0;marker-start:url(#marker416-6)"
+       id="path301-3"
+       sodipodi:nodetypes="cc" /><path
+       class="link-path node21 node2 dashed"
+       d="m -494.33774,162.02666 h -31.02831"
+       style="fill:none;stroke:#000000;stroke-width:1.167;stroke-dasharray:2.334, 2.334;stroke-dashoffset:0;marker-start:url(#marker416-6)"
+       id="path302-5"
+       sodipodi:nodetypes="cc" /><g
+       id="g389"
+       transform="translate(72.37192,-126.62135)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect282-7"
+         width="44.979168"
+         height="35.71875"
+         x="-642.64764"
+         y="270.78864"
+         ry="13.229166"
+         rx="13.229168" /><g
+         id="g388"
+         transform="translate(0.11573278)"><circle
+           class="symbol"
+           r="9.0352316"
+           style="fill:#6699cc;stroke-width:0.903523"
+           id="circle60-3"
+           cx="-624.6756"
+           cy="284.43814" /><circle
+           cx="-615.64044"
+           class="symbol fineline"
+           r="9.0352316"
+           style="fill:#6699cc;stroke:#000000;stroke-width:0.903523px"
+           id="circle61-1"
+           cy="284.43814" /><circle
+           class="nofill fineline"
+           r="9.0352316"
+           style="fill:none;stroke:#000000;stroke-width:0.903523px"
+           id="circle62-4"
+           cx="-624.6756"
+           cy="284.43814" /><path
+           class="link"
+           d="m -621.96509,283.08285 c 0,0.90353 0,1.80705 0,2.71058 0,0 0,0 0,0 0,0.90351 0.90352,1.35528 1.80705,1.35528 0.90352,0 1.80705,-0.45177 1.80705,-1.35528 0,-0.90353 0,-1.80705 0,-2.71058"
+           style="fill:none;stroke:#000000;stroke-width:0.903523px"
+           id="path62-7-6" /></g><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1318.4843,112.66454)"
+         id="text690-9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect690-0);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-97.425079"
+         y="0"><tspan
+           x="1093.3395"
+           y="302.96282"
+           id="tspan1293"><tspan
+             style="font-style:italic"
+             id="tspan1291">Union</tspan></tspan></text></g><path
+       class="link-path node0 node17 normal"
+       d="m -654.47837,162.02666 h 79.39658"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path396"
+       sodipodi:nodetypes="cc" /><path
+       class="link-path node0 node17 normal"
+       d="M -689.95013,222.88082 H -807.12747"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path395"
+       sodipodi:nodetypes="cc" /><path
+       class="link-path node0 node17 normal"
+       d="M -689.95013,162.02666 H -807.12747"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path188"
+       sodipodi:nodetypes="cc" /><path
+       class="link-path node0 node17 normal"
+       d="m -820.90928,92.869661 h 110.82735"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path308-8"
+       sodipodi:nodetypes="cc" /><path
+       class="link-path node0 node17 normal"
+       d="m -820.90928,109.47535 h 110.82735"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path392"
+       sodipodi:nodetypes="cc" /><path
+       class="link-path node12 node13 dotted"
+       d="m -824.3184,111.30517 113.42211,36.95621"
+       style="fill:#ffffff;stroke:#000000;stroke-width:1.16;stroke-dasharray:1.74;stroke-dashoffset:0;marker-end:url(#ColoredTriangle-9)"
+       id="path24-9"
+       sodipodi:nodetypes="cc" /><g
+       id="g386"
+       transform="translate(-32.37156,-126.62135)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect31-4"
+         width="64.822914"
+         height="35.71875"
+         x="-844.38489"
+         y="270.78864"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1510.5821,93.042138)"
+         id="text31-9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect32-2);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1079.7448"
+           y="306.12235"
+           id="tspan1295">Change
+</tspan><tspan
+           x="1091.7135"
+           y="325.07974"
+           id="tspan1297">Type</tspan></text></g><g
+       id="g385"
+       transform="translate(-32.37156,-127.10371)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect33-5"
+         width="64.822914"
+         height="35.71875"
+         x="-844.38489"
+         y="332.12515"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1510.7856,154.37864)"
+         id="text33-8"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect34-8);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1090.5749"
+           y="306.12235"
+           id="tspan1299">Time
+</tspan><tspan
+           x="1082.5865"
+           y="325.07974"
+           id="tspan1301">Instant</tspan></text></g><path
+       class="link-path node0 node17 normal"
+       d="M -525.51375,101.1725 H -636.66033"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path291-4"
+       sodipodi:nodetypes="cc" /><g
+       id="g403"
+       transform="translate(-5.2916664,-4.6302201)"><rect
+         class="objectproperty property object"
+         x="-612.49829"
+         y="95.231735"
+         width="54.138184"
+         height="21.14197"
+         style="fill:#aaccff;stroke-width:0.661363"
+         id="rect359-0"><title
+           id="title359-4">a pour prochaine étape</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1284.0566,-86.032585)"
+         id="text361-2"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect385-5);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-105.24725"
+         y="0"><tspan
+           x="1071.6256"
+           y="302.96282"
+           id="tspan1303">hasAttribute
+</tspan><tspan
+           x="1087.0651"
+           y="317.70751"
+           id="tspan1305">Version</tspan></text></g><g
+       id="g396"
+       transform="translate(2.8760822,-3.7454531)"><rect
+         class="objectproperty property object"
+         x="-631.9566"
+         y="159.8956"
+         width="41.127266"
+         height="11.753028"
+         style="fill:#aaccff;stroke-width:0.528165"
+         id="rect352-3"><title
+           id="title352-8">est un repère de type</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1309.7016,-22.348621)"
+         id="text353-0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect381-8);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-91.36927"
+         y="0"><tspan
+           x="1079.6891"
+           y="302.96282"
+           id="tspan1307">appliedTo</tspan></text></g><g
+       id="g393"
+       transform="translate(-2.044243,1.2964838)"><rect
+         class="objectproperty property object"
+         x="-793.39758"
+         y="127.06701"
+         width="69.485817"
+         height="11.850222"
+         style="fill:#ffffff;stroke-width:0.661363"
+         id="rect49-1"><title
+           id="title49-9">a pour prochaine étape</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1457.2753,-54.212968)"
+         id="text49-6"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect50-4);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-105.24725"
+         y="0"><tspan
+           x="1059.3"
+           y="302.96282"
+           id="tspan1309">rdfs:subClassOf</tspan></text></g><path
+       class="link-path node0 node17 normal"
+       d="m -497.91466,210.17398 v -20.64564 c 0,-3.54188 1.90621,-4.60741 3.35132,-5.83436 l 3.58659,-3.04514"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path299-5"
+       sodipodi:nodetypes="cssc" /><path
+       class="link-path node0 node17 normal"
+       d="m -489.26534,223.8117 h 31.98965 c 10.48898,0 10.38751,-0.96482 10.38751,-11.05839 v -27.99622"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path300-4"
+       sodipodi:nodetypes="cssc" /><g
+       id="g380"
+       transform="translate(61.134685,-126.13902)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect37-4"
+         width="64.822914"
+         height="35.71875"
+         x="-607.80316"
+         y="209.45215"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1273.4452,37.693638)"
+         id="text37-2"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect38-9);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1075.3942"
+           y="306.12235"
+           id="tspan1311">Attribute</tspan></text></g><g
+       id="g382"
+       transform="translate(60.773784,-127.10371)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect27-6"
+         width="64.822914"
+         height="35.71875"
+         x="-607.44226"
+         y="332.12515"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1273.8342,155.42865)"
+         id="text28-4"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect28-9);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1069.5533"
+           y="306.12235"
+           id="tspan1313">Landmark
+</tspan><tspan
+           x="1077.514"
+           y="325.07974"
+           id="tspan1315">Relation</tspan></text></g><g
+       id="g379"
+       transform="translate(21.715399,-126.13902)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect29-68"
+         width="64.822914"
+         height="35.71875"
+         x="-728.0047"
+         y="209.45215"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1393.9112,32.755648)"
+         id="text29-9"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect30-87);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1075.3942"
+           y="306.12235"
+           id="tspan1317">Attribute
+</tspan><tspan
+           x="1079.9808"
+           y="325.07974"
+           id="tspan1319">Version</tspan></text></g><g
+       id="g384"
+       transform="translate(21.715399,-127.10371)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect180"
+         width="64.822914"
+         height="35.71875"
+         x="-728.0047"
+         y="332.12515"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1394.3443,161.42866)"
+         id="text180"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect181);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1088.7144"
+           y="306.12235"
+           id="tspan1321">Event</tspan></text></g><g
+       id="g394"
+       transform="translate(6.9587439,-43.370219)"><rect
+         class="objectproperty property object"
+         x="-796.25812"
+         y="199.47775"
+         width="63.343365"
+         height="11.838252"
+         style="fill:#aaccff;stroke-width:0.661363"
+         id="rect16-3"><title
+           id="title15-2">a pour prochaine étape</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1462.9968,17.434802)"
+         id="text16-6"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect17-0);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-105.24725"
+         y="0"><tspan
+           x="1065.6212"
+           y="302.96282"
+           id="tspan1323">isChangeType</tspan></text></g><g
+       id="g383"
+       transform="translate(21.715399,-126.62135)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect178"
+         width="64.822914"
+         height="35.71875"
+         x="-728.0047"
+         y="270.78864"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1393.9374,99.030148)"
+         id="text178"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect179);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1079.7448"
+           y="306.12235"
+           id="tspan1325">Change</tspan></text></g><g
+       id="g391"
+       transform="translate(7.7878111,-12.091253)"><rect
+         class="objectproperty property object"
+         x="-801.28131"
+         y="116.72128"
+         width="65.589165"
+         height="9.6906395"
+         style="fill:#aaccff;stroke-width:0.661359"
+         id="rect51-6-9"><title
+           id="title50-6">a pour prochaine étape</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1437.8584,-65.638486)"
+         id="text51-0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect52-6);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-105.24725"
+         y="0"><tspan
+           x="1015.2346"
+           y="302.96282"
+           id="tspan1327">makesEffective</tspan></text></g><g
+       id="g392"
+       transform="translate(-1.5875,1.0835663)"><rect
+         class="objectproperty property object"
+         x="-778.18707"
+         y="86.92379"
+         width="38.151268"
+         height="9.7246094"
+         style="fill:#aaccff;stroke-width:0.661363"
+         id="rect53-4"><title
+           id="title52-8">a pour prochaine étape</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1457.4449,-95.418992)"
+         id="text53-7"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect54-2);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-105.24725"
+         y="0"><tspan
+           x="1082.9001"
+           y="302.96282"
+           id="tspan1329">outdates</tspan></text></g><g
+       id="g378"
+       transform="translate(-32.37156,-126.139)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect176"
+         width="64.822914"
+         height="35.71875"
+         x="-844.38489"
+         y="209.45213"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1510.2914,31.86923)"
+         id="text177"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect177);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1075.3942"
+           y="306.12235"
+           id="tspan1331">Attribute
+</tspan><tspan
+           x="1079.7448"
+           y="325.07974"
+           id="tspan1333">Change</tspan></text></g><g
+       id="g395"
+       transform="translate(-6.818083,-123.92793)"><rect
+         class="objectproperty property object"
+         x="-769.95685"
+         y="341.17334"
+         width="38.294479"
+         height="11.27082"
+         style="fill:#aaccff;stroke-width:0.661363"
+         id="rect357-1"><title
+           id="title357-3">a pour prochaine étape</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1449.2313,159.60366)"
+         id="text359-2"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect384-0);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-105.24725"
+         y="0"><tspan
+           x="1083.4329"
+           y="302.96282"
+           id="tspan1335">hasTime</tspan></text></g><g
+       id="g397"
+       transform="translate(142.03839,-109.7339)"><g
+         id="g398"
+         transform="translate(-66.935307,-12.647825)"><rect
+           class="objectproperty property object"
+           x="-709.28918"
+           y="311.90967"
+           width="51.338417"
+           height="11.385005"
+           style="fill:#aaccff;stroke-width:0.528162"
+           id="rect366-5"><title
+             id="title366-2">est un repère de type</title></rect><text
+           xml:space="preserve"
+           transform="matrix(0.62805223,0,0,0.62805223,-1381.8201,130.0106)"
+           id="text366-9"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect388-6);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+           x="-91.36927"
+           y="0"><tspan
+             x="1074.5918"
+             y="302.96282"
+             id="tspan1337">dependsOn</tspan></text></g></g><g
+       id="g399"
+       transform="translate(90.180311,1018.0993)"><rect
+         class="objectproperty property object"
+         x="-553.62512"
+         y="-818.18268"
+         width="33.227695"
+         height="9.7698765"
+         style="fill:#aaccff;stroke-width:0.528164"
+         id="rect398"><title
+           id="title398">est un repère de type</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1235.3199,-1000.5028)"
+         id="text398"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect400);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-91.36927"
+         y="0"><tspan
+           x="1086.7951"
+           y="302.96282"
+           id="tspan1339">relatum</tspan></text></g><g
+       id="g400"
+       transform="translate(38.872836,1046.4876)"><rect
+         class="objectproperty property object"
+         x="-554.29419"
+         y="-856.89801"
+         width="34.522038"
+         height="10.028829"
+         style="fill:#aaccff;stroke-width:0.528164"
+         id="rect399"><title
+           id="title399">est un repère de type</title></rect><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1235.3463,-1039.0887)"
+         id="text399"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect401);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-91.36927"
+         y="0"><tspan
+           x="1085.0636"
+           y="302.96282"
+           id="tspan1341">locatum</tspan></text></g><path
+       class="link-path node0 node17 normal"
+       d="m -452.25493,148.84133 v -37.28132 c 0,-10.48898 -0.96482,-10.38751 -11.05839,-10.38751 h -13.70872"
+       style="fill:none;stroke:#000000;stroke-width:1.16714px;stroke-opacity:1;marker-end:url(#TriangleStart_Fnone_S-000000-3)"
+       id="path401"
+       sodipodi:nodetypes="cssc" /><g
+       id="g401"
+       transform="translate(100.02408,-137.07956)"><g
+         id="g402"
+         transform="translate(2.6084808,-6.334882)"><rect
+           class="objectproperty property object"
+           x="-574.35217"
+           y="256.02563"
+           width="38.649132"
+           height="19.554722"
+           style="fill:#aaccff;stroke-width:0.661365"
+           id="rect134-8"><title
+             id="title134-3">a pour prochaine étape</title></rect><text
+           xml:space="preserve"
+           transform="matrix(0.62805223,0,0,0.62805223,-1253.1373,73.9677)"
+           id="text134-8"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7447px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect138-5);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+           x="-105.24725"
+           y="0"><tspan
+             x="1099.9883"
+             y="302.96282"
+             id="tspan1343">has
+</tspan><tspan
+             x="1083.4977"
+             y="317.70751"
+             id="tspan1345">Attribute</tspan></text></g></g><g
+       id="g381"
+       transform="translate(87.593018,-126.62135)"><rect
+         style="fill:#aaccff;fill-opacity:1;stroke:#000000;stroke-width:1.32292;stroke-linecap:round;stroke-miterlimit:1;stroke-dasharray:none"
+         id="rect35-38"
+         width="64.822914"
+         height="35.71875"
+         x="-580.70361"
+         y="270.78864"
+         ry="13.229166"
+         rx="13.229166" /><text
+         xml:space="preserve"
+         transform="matrix(0.62805222,0,0,0.62805222,-1247.0956,100.11013)"
+         id="text36-0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.9574px;line-height:1;font-family:Roboto;-inkscape-font-specification:Roboto;text-align:center;white-space:pre;shape-inside:url(#rect36-2);display:inline;fill:#000000;stroke:none;stroke-width:2.83465;stroke-dasharray:5.66929, 2.83465"
+         x="-99.127251"
+         y="0"><tspan
+           x="1069.5533"
+           y="306.12235"
+           id="tspan1347">Landmark</tspan></text></g></g><style
+     type="text/css"
+     id="style262">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-1">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-9"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-6"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-4">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-5"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-9"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-7">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-92"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-0"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-1-2">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-9-3"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-6-7"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-4-5">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-5-9"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-9-2"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-5">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-97"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-7"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-41">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-8"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-5"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-9">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-6"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-02"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-73">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-1"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-1"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-1-9">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-9-0"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-6-5"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-4-6">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-5-7"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-9-7"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-10">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-2"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-2"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-1-97">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-9-56"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-6-46"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-4-3">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-5-79"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-9-74"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-43">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-6-9"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-5-1"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-1-9-7">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-9-5"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-6-4"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-4-9">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-5-1"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-9-7-0"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-93">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-4"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-15"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-1-0">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-9-8"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-6-3"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-4-56">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-5-5"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-9-9"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-48">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-96"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-77"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-0">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-8-3"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-3"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-1-7">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-9-1"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-6-2"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     type="text/css"
+     id="style262-4-2">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#F69A2F;}
+</style><style
+     id="style833-5-15"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style><style
+     id="style833-3-9-0"
+     type="text/css">
+	.st0{fill:#FFFFFF;}
+</style></svg>

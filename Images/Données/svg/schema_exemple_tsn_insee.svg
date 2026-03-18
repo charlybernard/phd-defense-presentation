@@ -1,0 +1,1744 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.0"
+   width="1430.762"
+   height="887.54242"
+   viewBox="0 0 1144.6095 710.03394"
+   id="svg2"
+   xml:space="preserve"
+   inkscape:version="1.4.2 (1:1.4.2+202505120738+ebf0e940d0)"
+   sodipodi:docname="schema_exemple_tsn_insee.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"><metadata
+   id="metadata36223"><rdf:RDF><cc:Work
+       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+         rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><sodipodi:namedview
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1"
+   objecttolerance="10"
+   gridtolerance="10"
+   guidetolerance="10"
+   inkscape:pageopacity="0"
+   inkscape:pageshadow="2"
+   inkscape:window-width="1858"
+   inkscape:window-height="1016"
+   id="namedview36221"
+   showgrid="false"
+   inkscape:zoom="0.45116142"
+   inkscape:cx="1045.0805"
+   inkscape:cy="300.33596"
+   inkscape:window-x="0"
+   inkscape:window-y="0"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="g5113"
+   fit-margin-top="0"
+   fit-margin-left="0"
+   fit-margin-right="0"
+   fit-margin-bottom="0"
+   inkscape:showpageshadow="2"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   inkscape:lockguides="false"
+   showguides="true" /><defs
+   id="defs13233"><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect55" /><marker
+     style="overflow:visible"
+     id="Triangle"
+     refX="0"
+     refY="0"
+     orient="auto-start-reverse"
+     inkscape:stockid="Triangle arrow"
+     markerWidth="1.5"
+     markerHeight="1.5"
+     viewBox="0 0 1 1"
+     inkscape:isstock="true"
+     inkscape:collect="always"
+     preserveAspectRatio="xMidYMid"><path
+       transform="scale(0.5)"
+       style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+       d="M 5.77,0 -2.88,5 V -5 Z"
+       id="path135" /></marker><rect
+     x="449.79849"
+     y="209.18576"
+     width="96.066071"
+     height="49.0144"
+     id="rect27" /><rect
+     x="449.79849"
+     y="209.18576"
+     width="96.066071"
+     height="49.0144"
+     id="rect133" /><rect
+     x="449.79849"
+     y="209.18576"
+     width="96.066071"
+     height="58.736622"
+     id="rect211" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="358.33334"
+     height="113.88889"
+     id="rect118" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect3" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect8" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect10" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect13" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect21" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect23" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect30" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect32" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect34" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="259.59323"
+     height="138.96574"
+     id="rect39" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="388.11212"
+     height="109.18698"
+     id="rect41" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="388.11212"
+     height="109.18698"
+     id="rect43" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect46" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect48" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect50" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect58" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect61" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect62" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect64" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect66" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect68" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect81" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect83" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect85" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect87" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect89" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect95" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect99" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect100" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect101" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect103" /><rect
+     x="-952.77777"
+     y="-258.33334"
+     width="452.37155"
+     height="99.783157"
+     id="rect105" /><defs
+     id="defs18"><marker
+       id="marker1-8"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path1-1" /></marker><marker
+       id="marker3-29"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path2-3" /></marker><marker
+       id="marker8"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="white"
+         style="fill:#ffffff;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path3-9" /></marker><marker
+       id="marker9"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path4-08" /></marker><marker
+       id="marker10"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="white"
+         style="fill:#ffffff;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path5-8" /></marker><marker
+       id="marker11"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="white"
+         style="fill:#ffffff;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path6-5" /></marker><marker
+       id="marker14-0"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path7-9" /></marker><marker
+       id="marker15"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path8-6" /></marker><marker
+       id="marker16"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path9-3" /></marker><marker
+       id="marker18-8"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path10-5" /></marker><marker
+       id="marker20"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path11-6" /></marker><marker
+       id="marker21"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path12-1" /></marker><marker
+       id="marker23"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path13-1" /></marker><marker
+       id="marker24-5"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path14-9" /></marker><marker
+       id="marker25-8"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path15-4" /></marker><marker
+       id="marker26-8"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path16-1" /></marker><marker
+       id="marker27-0"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path17-3" /></marker><marker
+       id="marker28-0"
+       viewBox="-14 -10 28 20"
+       markerWidth="10"
+       markerHeight="10"
+       orient="auto"><path
+         d="M 0,0 -12,8 V -8 L 0,0"
+         class="filled"
+         style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+         id="path18-4" /></marker></defs><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect116" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect117-6" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect123" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect124" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect126" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect131" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect133-1" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect805" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect2-1" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect4" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect7" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect27-5" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect29-9" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect32-8" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect33-4" /><rect
+     x="1011.0719"
+     y="291.90472"
+     width="201.57701"
+     height="69.90831"
+     id="rect42-8" /><marker
+     id="marker105"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path105" /></marker><marker
+     id="marker106"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path106" /></marker><marker
+     id="marker107"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="white"
+       style="fill:#ffffff;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path107" /></marker><marker
+     id="marker108"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path108" /></marker><marker
+     id="marker109"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="white"
+       style="fill:#ffffff;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path109" /></marker><marker
+     id="marker110"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="white"
+       style="fill:#ffffff;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path110" /></marker><marker
+     id="marker111"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path111" /></marker><marker
+     id="marker112"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path112" /></marker><marker
+     id="marker113"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path113" /></marker><marker
+     id="marker114"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path114" /></marker><marker
+     id="marker115"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path115" /></marker><marker
+     id="marker116"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path116" /></marker><marker
+     id="marker117"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path117" /></marker><marker
+     id="marker118"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path118" /></marker><marker
+     id="marker119"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path119" /></marker><marker
+     id="marker120"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path120" /></marker><marker
+     id="marker121"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path121" /></marker><marker
+     id="marker122"
+     viewBox="-14 -10 28 20"
+     markerWidth="10"
+     markerHeight="10"
+     orient="auto"><path
+       d="M 0,0 -12,8 V -8 L 0,0"
+       class="filled"
+       style="fill:#000000;stroke:#000000;stroke-width:2px;stroke-dasharray:100px"
+       id="path122" /></marker><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect125" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect128" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect132" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect134" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect137" /><rect
+     x="88.660065"
+     y="-215.00066"
+     width="600.67194"
+     height="82.010559"
+     id="rect138" /></defs>
+	<style
+   type="text/css"
+   id="style4" />
+	<g
+   transform="translate(474.49456,2035.0705)"
+   style="display:inline"
+   inkscape:label="Communes 1860"
+   id="g5113"
+   inkscape:groupmode="layer"><text
+     xml:space="preserve"
+     transform="matrix(0.79999999,0,0,0.79999999,170.70261,900.17619)"
+     id="text27"
+     style="font-weight:bold;font-size:25px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect27);display:inline;fill:#ececec;stroke:#cccccc;stroke-width:5;stroke-linejoin:round;stroke-miterlimit:3"
+     x="81.132812"
+     y="0"><tspan
+       x="449.79883"
+       y="277.59308"
+       id="tspan4"><tspan
+         dx="0 18.054199 13.903809 13.903809 8.3251953 13.903809 13.903809 6.9458008 13.903809 13.903809 8.3251953 5.5541992 13.903809 8.3251953 16.674805 13.903809 13.903809"
+         style="font-weight:normal;-inkscape-font-specification:Arial;text-align:center;text-anchor:middle;fill:#000000;stroke:none"
+         id="tspan1">Charenton-le-Pont</tspan></tspan></text><text
+     xml:space="preserve"
+     transform="matrix(0.79999999,0,0,0.79999999,1084.5608,870.32057)"
+     id="text107"
+     style="font-weight:bold;font-size:25px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect133);display:inline;fill:#ececec;stroke:#cccccc;stroke-width:5;stroke-linejoin:round;stroke-miterlimit:3"
+     x="81.132812"
+     y="0"><tspan
+       x="449.79883"
+       y="277.59308"
+       id="tspan6"><tspan
+         dx="0 18.054199 13.903809 13.903809 8.3251953 13.903809 13.903809 6.9458008 13.903809 13.903809 8.3251953 5.5541992 13.903809 8.3251953 16.674805 13.903809 13.903809"
+         style="font-weight:normal;-inkscape-font-specification:Arial;text-align:center;text-anchor:middle;fill:#000000;stroke:none"
+         id="tspan5">Charenton-le-Pont</tspan></tspan></text><text
+     xml:space="preserve"
+     transform="matrix(0.79999999,0,0,0.79999999,1074.7789,869.49657)"
+     id="text211"
+     style="font-weight:bold;font-size:25px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect211);display:inline;fill:#ececec;stroke:#cccccc;stroke-width:5;stroke-linejoin:round;stroke-miterlimit:3"
+     x="29.677734"
+     y="0"><tspan
+       x="449.79883"
+       y="287.31574"
+       id="tspan8"><tspan
+         dx="0 18.054199 13.903809 13.903809 8.3251953 13.903809 13.903809 6.9458008 13.903809"
+         style="font-weight:normal;-inkscape-font-specification:Arial;text-align:center;text-anchor:middle;fill:#000000;stroke:none"
+         id="tspan7">Charenton</tspan></tspan></text><g
+     id="g25"
+     transform="translate(-245.72588,431.47864)"><rect
+       style="fill:#aa4400;stroke:#803300;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3"
+       id="rect2"
+       width="353.81888"
+       height="68.257179"
+       x="-207.24263"
+       y="-1979.7557"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,550.47149,-1757.9393)"
+       id="text3"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect3);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-933.62305"
+         y="-219.54626"
+         id="tspan10"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan9">Montmartre_1859</tspan></tspan></text></g><g
+     id="g24"
+     transform="translate(634.28601,204.61146)"><rect
+       style="fill:#aa4400;stroke:#803300;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3"
+       id="rect12"
+       width="230.94229"
+       height="68.257179"
+       x="-964.37793"
+       y="-1866.6482"
+       rx="7.9999995"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,-268.28773,-1642.5857)"
+       id="text13"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect13);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-857.26807"
+         y="-219.54626"
+         id="tspan16"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan11">Paris_1859</tspan></tspan></text></g><g
+     id="g21"
+     transform="translate(1350.1892,288.8805)"><rect
+       style="fill:#aa4400;stroke:#803300;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3"
+       id="rect14"
+       width="230.9424"
+       height="68.257179"
+       x="-961.74341"
+       y="-1950.9172"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,-265.78004,-1729.1008)"
+       id="text15"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-857.26807"
+         y="-219.54626"
+         id="tspan18"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan17">Paris_1860</tspan></tspan></text></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="M 143.49416,-1999.7419 H -134.69255"
+     id="path52"
+     sodipodi:nodetypes="cc" /><g
+     id="g140"><g
+       id="g62"
+       transform="translate(869.484,755.07178)"><text
+         xml:space="preserve"
+         transform="matrix(0.8,0,0,0.8,-643.85766,-2038.6054)"
+         id="text60"
+         style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect62);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+           x="257.80469"
+           y="-185.96982"
+           id="tspan20"><tspan
+             style="fill:#000000;stroke:none"
+             id="tspan19">tsn:hasVersion</tspan></tspan></text></g><path
+       style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+       d="m 352.38906,-1443.747 h 54.94178"
+       id="path70"
+       sodipodi:nodetypes="cc" /></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="m -264.14762,-1989.9184 v 110.8663"
+     id="path71"
+     sodipodi:nodetypes="cc" /><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="M 96.275223,-1999.7419 H 374.46192"
+     id="path78"
+     sodipodi:nodetypes="cc" /><g
+     id="g36"
+     transform="translate(558.92169,-140.94373)"><rect
+       style="fill:#5151ae;fill-opacity:1;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3"
+       id="rect29"
+       width="138.15805"
+       height="68.257179"
+       x="-508.11603"
+       y="-1892.9268"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,141.71881,-1668.8642)"
+       id="text30"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect30);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-783.5376"
+         y="-219.54626"
+         id="tspan24"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan21">COG</tspan></tspan></text></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="M 193.02095,-1813.3859 H -85.165757"
+     id="path79"
+     sodipodi:nodetypes="cc" /><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="M 46.748435,-1813.3859 H 324.93514"
+     id="path80"
+     sodipodi:nodetypes="cc" /><g
+     id="g45"
+     transform="translate(587.51367,-41.568873)"><rect
+       style="fill:#71c837;stroke:#447821;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3"
+       id="rect37"
+       width="227.18088"
+       height="103.36478"
+       x="-581.21942"
+       y="-1823.4994"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,190.61868,-1602.4105)"
+       id="text38"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect39);display:inline;fill:#000000;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"
+       x="0"
+       y="0"><tspan
+         x="-939.69189"
+         y="-219.54626"
+         id="tspan26"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold';text-anchor:middle"
+           id="tspan25">COG_Nv_</tspan></tspan><tspan
+         x="-945.20947"
+         y="-169.54626"
+         id="tspan28"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold';text-anchor:middle"
+           id="tspan27">Commune</tspan></tspan></text></g><g
+     id="g80"
+     transform="translate(-159.31605,294.59608)"><rect
+       style="fill:#ffffff;stroke:none;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"
+       id="rect80"
+       width="194.3456"
+       height="38.242195"
+       x="-202.00436"
+       y="-2239.2595"
+       rx="0"
+       ry="0" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-415.20031,-2059.925)"
+       id="text80"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect81);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="276.70117"
+         y="-185.96982"
+         id="tspan30"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan29">tsn:hasLevel</tspan></tspan></text></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="m 503.91699,-1989.9184 v 110.8663"
+     id="path82"
+     sodipodi:nodetypes="cc" /><g
+     id="g82"
+     transform="translate(-159.31605,294.59608)"><rect
+       style="fill:#ffffff;stroke:none;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"
+       id="rect82"
+       width="194.3456"
+       height="38.242195"
+       x="-202.00436"
+       y="-2239.2595"
+       rx="0"
+       ry="0" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-415.20031,-2059.925)"
+       id="text82"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect83);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="276.70117"
+         y="-185.96982"
+         id="tspan36"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan35">tsn:hasLevel</tspan></tspan></text></g><g
+     id="g34"
+     transform="translate(-154.87121,-135.92835)"><rect
+       style="fill:#75758a;fill-opacity:1;stroke:#5151ae;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-opacity:1"
+       id="rect31"
+       width="230.9424"
+       height="68.257179"
+       x="-224.7476"
+       y="-1897.9421"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,471.28414,-1676.6531)"
+       id="text32"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect32);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-853.05664"
+         y="-219.54626"
+         id="tspan38"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan37">COG_1859</tspan></tspan></text></g><g
+     id="g35"
+     transform="translate(352.39413,-148.46668)"><rect
+       style="fill:#75758a;fill-opacity:1;stroke:#5151ae;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-opacity:1"
+       id="rect33"
+       width="230.9424"
+       height="68.257179"
+       x="36.051662"
+       y="-1885.4038"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,732.53263,-1664.1147)"
+       id="text34"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect34);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-853.05664"
+         y="-219.54626"
+         id="tspan41"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan39">COG_1860</tspan></tspan></text></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="m -214.62077,-1786.8869 v 110.8663"
+     id="path83"
+     sodipodi:nodetypes="cc" /><g
+     id="g84"
+     transform="translate(-93.830411,491.22762)"><g
+       id="g85"
+       transform="translate(-16.911922)"><rect
+         style="fill:#ffffff;stroke:none;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"
+         id="rect84"
+         width="167.74757"
+         height="31.149389"
+         x="-187.75223"
+         y="-2235.7131"
+         rx="0"
+         ry="0" /><text
+         xml:space="preserve"
+         transform="matrix(0.8,0,0,0.8,-415.20031,-2059.925)"
+         id="text84"
+         style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect85);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+           x="288.94727"
+           y="-185.96982"
+           id="tspan44"><tspan
+             style="fill:#000000;stroke:none"
+             id="tspan43">tsn:hasUnit</tspan></tspan></text></g></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="m 503.91699,-1786.8869 v 110.8663"
+     id="path85"
+     sodipodi:nodetypes="cc" /><g
+     id="g87"
+     transform="translate(624.70735,491.22762)"><g
+       id="g86"
+       transform="translate(-16.911922)"><rect
+         style="fill:#ffffff;stroke:none;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"
+         id="rect86"
+         width="167.74757"
+         height="31.149389"
+         x="-187.75223"
+         y="-2235.7131"
+         rx="0"
+         ry="0" /><text
+         xml:space="preserve"
+         transform="matrix(0.8,0,0,0.8,-415.20031,-2059.925)"
+         id="text86"
+         style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect87);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+           x="288.94727"
+           y="-185.96982"
+           id="tspan46"><tspan
+             style="fill:#000000;stroke:none"
+             id="tspan45">tsn:hasUnit</tspan></tspan></text></g></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="M 193.02095,-1627.9081 H -85.165759"
+     id="path95"
+     sodipodi:nodetypes="cc" /><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="M 96.275217,-1627.9081 H 374.46192"
+     id="path96"
+     sodipodi:nodetypes="cc" /><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:19.2, 4.8, 2.4, 4.8;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="M 193.02094,-1514.1485 H -85.165762"
+     id="path97"
+     sodipodi:nodetypes="cc" /><g
+     id="g27"
+     transform="translate(548.73707,423.69385)"><rect
+       style="fill:#803300;fill-opacity:1;stroke:#552200;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-opacity:1"
+       id="rect117"
+       width="249.74995"
+       height="68.257179"
+       x="-553.72736"
+       y="-1971.9709"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,189.38227,-1747.9086)"
+       id="text118"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect118);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-911.12354"
+         y="-219.54626"
+         id="tspan48"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan47">Montmartre</tspan></tspan></text></g><g
+     id="g23"
+     transform="translate(952.62829,391.43397)"><rect
+       style="fill:#803300;fill-opacity:1;stroke:#552200;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-opacity:1"
+       id="rect22"
+       width="138.15805"
+       height="68.257179"
+       x="-901.82263"
+       y="-2053.4707"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,-251.98777,-1829.4082)"
+       id="text23"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect23);display:inline;fill:#ffffff;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"><tspan
+         x="-787.74902"
+         y="-219.54626"
+         id="tspan50"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold'"
+           id="tspan49">Paris</tspan></tspan></text></g><g
+     id="g97"
+     transform="translate(608.74856,294.59608)"><rect
+       style="fill:#ffffff;stroke:none;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"
+       id="rect97"
+       width="194.3456"
+       height="38.242195"
+       x="-202.00436"
+       y="-2239.2595"
+       rx="0"
+       ry="0" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-415.20031,-2059.925)"
+       id="text97"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect99);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="276.70117"
+         y="-185.96982"
+         id="tspan52"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan51">tsn:hasLevel</tspan></tspan></text></g><g
+     id="g98"
+     transform="translate(608.74856,294.59608)"><rect
+       style="fill:#ffffff;stroke:none;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"
+       id="rect98"
+       width="194.3456"
+       height="38.242195"
+       x="-202.00436"
+       y="-2239.2595"
+       rx="0"
+       ry="0" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-415.20031,-2059.925)"
+       id="text98"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect100);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="276.70117"
+         y="-185.96982"
+         id="tspan54"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan53">tsn:hasLevel</tspan></tspan></text></g><g
+     id="g43"
+     transform="translate(-47.149873,-7.4535171)"><rect
+       style="fill:#9ecd7e;fill-opacity:1;stroke:#71c837;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-opacity:1"
+       id="rect42"
+       width="329.99597"
+       height="103.36478"
+       x="386.06888"
+       y="-1857.6147"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,1157.3313,-1638.7719)"
+       id="text42"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect43);display:inline;fill:#000000;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"
+       x="0"
+       y="0"><tspan
+         x="-875.43311"
+         y="-219.54626"
+         id="tspan56"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold';text-anchor:middle"
+           id="tspan55">COG_Nv_
+</tspan></tspan><tspan
+         x="-950.46973"
+         y="-169.54626"
+         id="tspan58"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold';text-anchor:middle"
+           id="tspan57">Commune_1860</tspan></tspan></text></g><path
+     style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;marker-end:url(#Triangle)"
+     d="m -390.62077,-1785.1273 v 222.8663"
+     id="path101"
+     sodipodi:nodetypes="cc" /><g
+     id="g103"
+     transform="translate(-269.83041,523.22762)"><g
+       id="g102"
+       transform="translate(-16.911922)"><rect
+         style="fill:#ffffff;stroke:none;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"
+         id="rect102"
+         width="167.74757"
+         height="31.149389"
+         x="-187.75223"
+         y="-2235.7131"
+         rx="0"
+         ry="0" /><text
+         xml:space="preserve"
+         transform="matrix(0.8,0,0,0.8,-415.20031,-2059.925)"
+         id="text102"
+         style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect103);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+           x="288.94727"
+           y="-185.96982"
+           id="tspan60"><tspan
+             style="fill:#000000;stroke:none"
+             id="tspan59">tsn:hasUnit</tspan></tspan></text></g></g><g
+     id="g44"
+     transform="translate(-248.47763,10.100316)"><rect
+       style="fill:#9ecd7e;fill-opacity:1;stroke:#71c837;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-opacity:1"
+       id="rect40"
+       width="329.99597"
+       height="103.36478"
+       x="-180.66797"
+       y="-1875.1686"
+       rx="8"
+       ry="8" /><text
+       xml:space="preserve"
+       transform="matrix(0.79999999,0,0,0.79999999,590.59447,-1656.3257)"
+       id="text40"
+       style="font-size:50px;line-height:1;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect41);display:inline;fill:#000000;stroke:none;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3"
+       x="0"
+       y="0"><tspan
+         x="-875.43311"
+         y="-219.54626"
+         id="tspan62"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold';text-anchor:middle"
+           id="tspan61">COG_Nv_
+</tspan></tspan><tspan
+         x="-950.46973"
+         y="-169.54626"
+         id="tspan64"><tspan
+           style="font-weight:bold;-inkscape-font-specification:'Arial Bold';text-anchor:middle"
+           id="tspan63">Commune_1859</tspan></tspan></text></g><g
+     id="g139"
+     transform="translate(64)"><rect
+       style="fill:#5151ae;fill-opacity:1;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect122"
+       width="37.599998"
+       height="37.599998"
+       x="-524.00629"
+       y="-1460.0825" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-655.49694,-1281.0691)"
+       id="text122"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect125);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="232.25781"
+         y="-185.96982"
+         id="tspan66"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan65">tsn:Nomenclature</tspan></tspan></text><rect
+       style="fill:#803300;fill-opacity:1;stroke:#552200;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect129"
+       width="37.599998"
+       height="37.599998"
+       x="-524.00629"
+       y="-1411.9595" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-726.64538,-1232.946)"
+       id="text129"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect132);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="321.19336"
+         y="-185.96982"
+         id="tspan68"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan67">tsn:Unit</tspan></tspan></text><rect
+       style="fill:#71c837;fill-opacity:1;stroke:#447821;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect135"
+       width="37.599998"
+       height="37.599998"
+       x="-524.00629"
+       y="-1363.8365" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-716.8485,-1184.8231)"
+       id="text135"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect137);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="308.94727"
+         y="-185.96982"
+         id="tspan70"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan69">tsn:Level</tspan></tspan></text></g><g
+     id="g138"
+     transform="translate(79.166312)"><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-263.53744,-1281.0691)"
+       id="text127"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect128);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="165.54883"
+         y="-185.96982"
+         id="tspan72"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan71">tsn:NomenclatureVersion</tspan></tspan></text><rect
+       style="fill:#75758a;fill-opacity:1;stroke:#5151ae;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect127"
+       width="37.599998"
+       height="37.599998"
+       x="-185.414"
+       y="-1460.0825" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-334.68588,-1232.9461)"
+       id="text130"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect134);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="254.48438"
+         y="-185.96982"
+         id="tspan74"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan73">tsn:UnitVersion</tspan></tspan></text><rect
+       style="fill:#aa4400;fill-opacity:1;stroke:#803300;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect130"
+       width="37.599998"
+       height="37.599998"
+       x="-185.414"
+       y="-1411.9595" /><text
+       xml:space="preserve"
+       transform="matrix(0.8,0,0,0.8,-324.889,-1184.8231)"
+       id="text136"
+       style="font-size:40px;line-height:0.9;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect138);display:inline;fill:none;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none"><tspan
+         x="242.23828"
+         y="-185.96982"
+         id="tspan76"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan75">tsn:LevelVersion</tspan></tspan></text><rect
+       style="fill:#9ecd7e;fill-opacity:1;stroke:#71c837;stroke-width:2.4;stroke-linejoin:round;stroke-miterlimit:3;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect136"
+       width="37.599998"
+       height="37.599998"
+       x="-185.414"
+       y="-1363.8365" /></g></g>
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+</svg>
